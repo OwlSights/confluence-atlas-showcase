@@ -21,3 +21,7 @@ Could a fictional library open a reading room on Monday? The furniture delivery 
 1. Walk through the reading-room example from initial question to revised conclusion using synthetic records.
 2. Verify that changing the inspection evidence updates the assessment for the reading room and leaves an unrelated project alone.
 3. Publish the observed results alongside the example so readers can compare the expected and actual behavior.
+
+## Development notes
+
+- [December 25, 2026: observed synthetic condition replay](development-notes/2026-12-25-synthetic-condition-replay.md). The project assessment changed from on track to at risk and back to on track as reviewed fictional supply evidence changed. Hosted pilot preparation is underway; no public deployment is claimed.
