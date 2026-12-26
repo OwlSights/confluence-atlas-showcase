@@ -24,3 +24,7 @@ A private, invite-only usability pilot is being prepared. Secure hosting, mobile
 - 78 frontend tests and four authenticated browser workflows passed on the isolated development candidate, including desktop/phone viewport checks. A production frontend build and bundle secret scan passed.
 - A local, synthetic access smoke test provisioned 88 disposable test identities split across two workspaces and ran up to eight concurrent sign-in/read workflows. All 88 completed; all 88 were correctly isolated from the other workspace. Wall time was 4.62 seconds (observed on the development machine; not a hosted throughput or security certification).
 - Four hosted-preflight configuration/marker tests passed. No hosted endpoint has been created; external TLS, deployment recovery, capacity and independent review remain required.
+
+## Final local regression
+
+The complete candidate backend test suite finished on December 25 with **474 passed, zero failures, and four dependency deprecation warnings**. The local regression gate passed. This does not establish hosted capacity, external security, or production readiness; the private pilot remains pending secure deployment and external validation.
