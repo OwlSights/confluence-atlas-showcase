@@ -17,3 +17,10 @@ All three replay steps completed successfully on December 25 using a disposable 
 ## Next milestone
 
 A private, invite-only usability pilot is being prepared. Secure hosting, mobile/browser checks, account isolation, recovery rehearsal, and usability validation remain release gates. No production readiness or public availability is claimed.
+
+## Additional private-pilot development checks — same day
+
+- Simplified the desktop overview around the current question, latest reviewed evidence and next check. Detailed dependencies and review tooling remain expandable; the mobile view keeps the question, evidence and calendar.
+- 78 frontend tests and four authenticated browser workflows passed on the isolated development candidate, including desktop/phone viewport checks. A production frontend build and bundle secret scan passed.
+- A local, synthetic access smoke test provisioned 88 disposable test identities split across two workspaces and ran up to eight concurrent sign-in/read workflows. All 88 completed; all 88 were correctly isolated from the other workspace. Wall time was 4.62 seconds (observed on the development machine; not a hosted throughput or security certification).
+- Four hosted-preflight configuration/marker tests passed. No hosted endpoint has been created; external TLS, deployment recovery, capacity and independent review remain required.
