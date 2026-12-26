@@ -28,3 +28,7 @@ A private, invite-only usability pilot is being prepared. Secure hosting, mobile
 ## Final local regression
 
 The complete candidate backend test suite finished on December 25 with **474 passed, zero failures, and four dependency deprecation warnings**. The local regression gate passed. This does not establish hosted capacity, external security, or production readiness; the private pilot remains pending secure deployment and external validation.
+
+## Refined dashboard candidate — final local verification
+
+A subsequent private dashboard refinement introduced a focused overview, larger navigation targets, a connected onboarding path, optional appearance themes, private device-local wallpaper, and calendar-based ambient decoration with reduced-motion support. The refined candidate passed **474 backend tests, 88 frontend tests, and four authenticated browser workflows**, plus the production build and bundle secret scan. Backend regression: zero failures and four dependency deprecation warnings. These are synthetic/local checks, not evidence of hosted performance, general security, or actual user engagement. Private hosting and invitations remain paused.
