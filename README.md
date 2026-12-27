@@ -25,3 +25,4 @@ Could a fictional library open a reading room on Monday? The furniture delivery 
 ## Development notes
 
 - [December 25, 2026: observed synthetic condition replay](development-notes/2026-12-25-synthetic-condition-replay.md). The project assessment changed from on track to at risk and back to on track as reviewed fictional supply evidence changed. Hosted pilot preparation is underway; no public deployment is claimed.
+- [December 27, 2026: Navigator and hosted pilot checkpoint](development-notes/2026-12-27-hosted-pilot-checkpoint.md). R7 has been installed and checked on a dedicated private test host; synthetic recovery and basic responsiveness passed. External access and first-five pilot invitations remain gated on security and recovery verification.
